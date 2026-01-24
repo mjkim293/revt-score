@@ -290,7 +290,7 @@ function App() {
         <div className="bg-white rounded-2xl shadow-xl p-8 mb-6">
           <div className="flex items-center gap-3 mb-6">
             <Calculator className="text-indigo-600" size={32} />
-            <h1 className="text-3xl font-bold text-gray-800">REVT 어휘력검사 자동 산출</h1>
+            <h1 className="text-3xl font-bold text-gray-800">REVT 점수 계산기</h1>
           </div>
           
           <div className="space-y-6">
@@ -462,7 +462,7 @@ function App() {
 
             <div className="mt-6 p-4 bg-green-50 rounded-lg border border-green-200">
               <p className="text-sm text-green-800">
-                ✅ <strong>모든 기능이 완성되었습니다!</strong> 백분위, 등가연령, 표준점수를 한 번에 확인하고 복사할 수 있습니다.
+                ✅ </strong> 백분위, 등가연령, 표준점수를 한 번에 확인하고 복사할 수 있습니다.
               </p>
             </div>
           </div>
@@ -477,6 +477,7 @@ function App() {
           <p className="text-xs text-gray-400 mt-2 leading-relaxed">
             This program was developed by the Ewha Child Language Lab for research purposes.<br />
             Unauthorized distribution, sharing, or reproduction is strictly prohibited.
+            Contact: minji.k@ewha.ac.kr
           </p>
         </footer>
       </div>
