@@ -199,7 +199,7 @@ function App() {
       const lowerP = percentiles[i];
       const upperP = percentiles[i + 1];
       if (scoreNum > normData[lowerP] && scoreNum < normData[upperP]) {
-        return `${lowerP}~${upperP}%ile`;
+        return `${lowerP}-${upperP}%ile`;
       }
     }
     return null;
@@ -232,7 +232,7 @@ function App() {
     } else if (scoreNum >= norms.minus1sd && scoreNum < norms.mean) {
       return '-1SD ~ M';
     } else {
-      return '>M';
+      return 'M<';
     }
   };
 
@@ -312,7 +312,7 @@ function App() {
 
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                수용어휘 점수
+                (R) 수용어휘 점수
               </label>
               <input
                 type="number"
@@ -325,7 +325,7 @@ function App() {
 
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                표현어휘 점수
+                (E) 표현어휘 점수
               </label>
               <input
                 type="number"
@@ -356,13 +356,13 @@ function App() {
         {results && (
           <div className="bg-white rounded-2xl shadow-xl p-8">
             <div className="flex items-center gap-3 mb-6">
-              <FileText className="text-green-600" size={28} />
+              <FileText className="text-purple-600" size={28} />
               <h2 className="text-2xl font-bold text-gray-800">검사 결과</h2>
             </div>
             
             <div className="space-y-4">
               <div className="bg-blue-50 rounded-lg p-5 border-l-4 border-blue-500">
-                <h3 className="font-semibold text-gray-700 mb-3 text-lg">수용어휘</h3>
+                <h3 className="font-semibold text-gray-700 mb-3 text-lg">(R) 수용어휘</h3>
                 <div className="space-y-2">
                   <p className="text-sm text-gray-600">원점수: <span className="font-semibold">{receptiveScore}점</span></p>
                   <div className="flex items-center gap-2">
@@ -373,7 +373,7 @@ function App() {
                       title="복사"
                     >
                       {copied.receptivePercentile ? (
-                        <Check className="text-green-600" size={16} />
+                        <Check className="text-purple-600" size={16} />
                       ) : (
                         <Copy className="text-blue-600" size={16} />
                       )}
@@ -387,7 +387,7 @@ function App() {
                       title="복사"
                     >
                       {copied.receptiveAge ? (
-                        <Check className="text-green-600" size={16} />
+                        <Check className="text-purple-600" size={16} />
                       ) : (
                         <Copy className="text-blue-600" size={16} />
                       )}
@@ -401,7 +401,7 @@ function App() {
                       title="복사"
                     >
                       {copied.receptiveStd ? (
-                        <Check className="text-green-600" size={16} />
+                        <Check className="text-purple-600" size={16} />
                       ) : (
                         <Copy className="text-blue-600" size={16} />
                       )}
@@ -411,7 +411,7 @@ function App() {
               </div>
 
               <div className="bg-purple-50 rounded-lg p-5 border-l-4 border-purple-500">
-                <h3 className="font-semibold text-gray-700 mb-3 text-lg">표현어휘</h3>
+                <h3 className="font-semibold text-gray-700 mb-3 text-lg">(E) 표현어휘</h3>
                 <div className="space-y-2">
                   <p className="text-sm text-gray-600">원점수: <span className="font-semibold">{expressiveScore}점</span></p>
                   <div className="flex items-center gap-2">
@@ -422,7 +422,7 @@ function App() {
                       title="복사"
                     >
                       {copied.expressivePercentile ? (
-                        <Check className="text-green-600" size={16} />
+                        <Check className="text-purple-600" size={16} />
                       ) : (
                         <Copy className="text-purple-600" size={16} />
                       )}
@@ -436,7 +436,7 @@ function App() {
                       title="복사"
                     >
                       {copied.expressiveAge ? (
-                        <Check className="text-green-600" size={16} />
+                        <Check className="text-purple-600" size={16} />
                       ) : (
                         <Copy className="text-purple-600" size={16} />
                       )}
@@ -450,7 +450,7 @@ function App() {
                       title="복사"
                     >
                       {copied.expressiveStd ? (
-                        <Check className="text-green-600" size={16} />
+                        <Check className="text-purple-600" size={16} />
                       ) : (
                         <Copy className="text-purple-600" size={16} />
                       )}
