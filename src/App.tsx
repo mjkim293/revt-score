@@ -459,30 +459,31 @@ function App() {
                 </div>
               </div>
             </div>
-
             <div className="mt-6 p-4 bg-green-50 rounded-lg border border-green-200">
-              <p className="text-sm text-green-800">
-                ✅ </strong> 백분위, 등가연령, 표준점수를 한 번에 확인하고 복사할 수 있습니다.
-              </p>
-            </div>
-          </div>
-        )}
+  <p className="text-sm text-green-800">
+    ✅ <strong>백분위, 등가연령, 표준점수</strong>를 한 번에 확인하고 복사할 수 있습니다.
+  </p>
+</div>
+</div>
+)}
 
-        {/* Footer */}
-        <footer className="mt-8 mb-4 text-center">
-          <p className="text-xs text-gray-500 leading-relaxed">
-            본 프로그램은 이화여자대학교 아동언어연구실에서 연구 목적으로 개발되었습니다.<br />
-            연구실 내부 사용만 허용되며, 무단 배포, 공유 및 복제를 금합니다.
-          </p>
-          <p className="text-xs text-gray-400 mt-2 leading-relaxed">
-            This program was developed by the Ewha Child Language Lab for research purposes.<br />
-            Unauthorized distribution, sharing, or reproduction is strictly prohibited.
-            Contact: minji.k@ewha.ac.kr
-          </p>
-        </footer>
-      </div>
-    </div>
-  );
+{/* Footer */}
+<footer className="mt-8 mb-4 text-center">
+  <p className="text-xs text-gray-500 leading-relaxed">
+    본 프로그램은 이화여자대학교 아동언어연구실에서 연구 목적으로 개발되었습니다.<br />
+    연구실 내부 사용만 허용되며, 무단 배포, 공유 및 복제를 금합니다.
+  </p>
+  <p className="text-xs text-gray-400 mt-2 leading-relaxed">
+    This program was developed by the Ewha Child Language Lab for research purposes.<br />
+    Unauthorized distribution, sharing, or reproduction is strictly prohibited.<br />
+    Contact: minji.k@ewha.ac.kr
+  </p>
+</footer>
+</div>
+</div>
+);
 }
 
 export default App;
+
+           
